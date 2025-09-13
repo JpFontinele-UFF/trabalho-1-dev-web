@@ -43,13 +43,13 @@ public class Main
 					System.out.print('\n' + "Informe o nome do aluno: ");
 					nome = scanner.nextLine();
 
-					System.out.print("Informe a data de ingresso do aluno [DD-MM-AAAA]: ");
+					System.out.print('\n' + "Informe a data de ingresso do aluno [DD-MM-AAAA] : ");
 					dataIngresso = scanner.nextLine();
 
-					System.out.print("Informe o e-mail do aluno: ");
+					System.out.print('\n' +"Informe o e-mail do aluno: ");
 					email = scanner.nextLine();
 
-					System.out.print("Informe o CR do aluno: ");
+					System.out.print('\n' + "Informe o CR do aluno: ");
 					cr = Double.parseDouble(scanner.nextLine());
 
 					umAluno = new Aluno(matricula, nome, email, Util.strToLocalDate(dataIngresso), cr);
@@ -91,7 +91,7 @@ public class Main
 
 					switch (opcaoAlteracao)
 					{    case 1:
-							System.out.print("Digite o novo nome: ");
+							System.out.print('\n' + "Digite o novo nome: ");
 							String novoNome = scanner.nextLine();
 
 							umAluno.setNome(novoNome);
@@ -110,7 +110,7 @@ public class Main
 							break;
 
 						case 2:
-							System.out.print("Digite o novo email: ");
+							System.out.print('\n' + "Digite o novo email: ");
 							String novoEmail = scanner.nextLine();
 
 							umAluno.setEmail(novoEmail);
@@ -129,7 +129,7 @@ public class Main
 							break;
 
 						case 3:
-							System.out.print("Digite o novo CR: ");
+							System.out.print('\n' + "Digite o novo CR: ");
 							double novoCr = Double.parseDouble(scanner.nextLine());
 
 							umAluno.setCr(novoCr);
